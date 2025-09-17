@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manahil's Hobbies</title>
+  <style>
+    /* Fonts & General */
+    body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #f9d9eb, #e6d9ff, #d9f3ff);
+      background-size: 400% 400%;
+      animation: gradientBG 12s ease infinite;
+      color: #3a0066;
+    }
+
+    @keyframes gradientBG {
+      0% {background-position: 0% 50%;}
+      50% {background-position: 100% 50%;}
+      100% {background-position: 0% 50%;}
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background: rgba(255, 255, 255, 0.6);
+      backdrop-filter: blur(10px);
+      border-bottom: 4px solid #9a4ef5;
+      border-radius: 0 0 25px 25px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 2.8rem;
+      color: #6a1b9a;
+    }
+
+    p.subtitle {
+      font-size: 1.1rem;
+      color: #444;
+      margin-top: 10px;
+    }
+
+    section {
+      margin: 30px auto;
+      max-width: 900px;
+      padding: 25px;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(8px);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    section:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    }
+
+    h2 {
+      color: #6b2fa0;
+      margin-bottom: 15px;
+      font-size: 1.8rem;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    ul li::before {
+      content: "✨ ";
+      color: #ff66b3;
+    }
+
+    .highlight {
+      font-weight: bold;
+      color: #9a1fff;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(106, 27, 154, 0.8);
+      color: white;
+      margin-top: 40px;
+      border-radius: 25px 25px 0 0;
+      font-size: 0.95rem;
+    }
+
+    /* Cute animation for emojis */
+    .emoji {
+      display: inline-block;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🌈 Welcome to My World of Hobbies 🌈</h1>
+    <p class="subtitle">By <span class="highlight">Manahil</span>, 9th Grade Student 💜</p>
+  </header>
+
+  <section>
+    <h2>🌸 My Family Background</h2>
+    <p>
+      I come from a <span class="highlight">loving and supportive family</span> 💕 who always motivate me to 
+      learn, dream, and achieve. Their encouragement gives me the confidence to explore 
+      <span class="highlight">technology, creativity, and education</span>. Without them, I wouldn’t be 
+      the girl who dreams big about robotics and video creation today.
+    </p>
+  </section>
+
+  <section>
+    <h2>🏆 My Personal Achievements</h2>
+    <ul>
+      <li>Currently in <span class="highlight">9th Grade</span>.</li>
+      <li>Started my YouTube channel <span class="highlight">@MathUnfolded-WORLWIDE</span> at age 13.</li>
+      <li>My animated reels often reach <span class="highlight">1000+ views</span>.</li>
+      <li>40+ amazing subscribers already supporting my journey 🎉.</li>
+      <li>Passionate about <span class="highlight">AI & Robotics</span> for the future.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>🤖 Hobby 1: Robotics</h2>
+    <p>
+      Robots are my <span class="highlight">favorite creations</span>! I love building, designing, and 
+      learning how they work. My dream is to make robots that can <span class="highlight">help people</span> 
+      in daily life 💡. To anyone who wants to start robotics: begin with small projects, 
+      learn coding like <span class="highlight">Python</span>, and never stop experimenting 🚀.
+    </p>
+  </section>
+
+  <section>
+    <h2>🎬 Hobby 2: Video Editing & My Channel</h2>
+    <p>
+      I also enjoy creating and editing videos 🎥. On my channel 
+      <span class="highlight">@MathUnfolded-WORLWIDE</span>, I post animated math reels which often 
+      cross <span class="highlight">1000 views</span>. With <span class="highlight">40 subscribers</span> and 
+      growing, I aim to make learning fun, creative, and inspiring for students worldwide 🌍.
+    </p>
+  </section>
+
+  <footer>
+    <p>💜 Made with love by Manahil | Future Robotics & AI Innovator 🤖✨</p>
+  </footer>
+</body>
+</html>
